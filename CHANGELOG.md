@@ -30,3 +30,7 @@
 - 为了方便不同平台管理。
 - 创建 README.md 与 CHANGELOG.md
 - 为了更好的维护和管理。
+
+[LOG] [2026-11-28 18:45] 结构调整
+- 建立 kuaishou/、bilibili/ 平台目录（以 .gitkeep 占位）与 templates/ 通用模板目录（附说明）
+- 按 README.md 规范补齐仓库骨架，使平台/项目/素材类型三级结构可直接投入使用。
